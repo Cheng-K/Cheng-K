@@ -28,8 +28,8 @@
   <tr>
     <td>
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Cheng-K&show_icons=true&hide_border=true&theme=dark" />
-        <img src="https://github-readme-stats.vercel.app/api?username=Cheng-K&show_icons=true&hide_border=true&theme=default" alt="Cheng's GitHub stats" />
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Cheng-K&show_icons=true&hide_border=true&theme=dark_github" />
+        <img src="https://github-stats-extended.vercel.app/api?username=Cheng-K&show_icons=true&hide_border=true&theme=light_github" alt="Cheng's GitHub stats" />
       </picture>
     </td>
     <td>
