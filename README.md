@@ -42,8 +42,5 @@
 </table>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cheng-K/Cheng-K/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Cheng-K/Cheng-K/output/github-snake.svg" alt="Snake animation eating my contribution graph" />
-  </picture>
+  <img src="metrics.svg" alt="Metrics infographic with an isometric calendar of my contributions" />
 </p>
