@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=2F81F7&center=true&vCenter=true&width=650&lines=Hi%2C+I%27m+Cheng+%F0%9F%91%8B;Learning+in+public%2C+one+commit+at+a+time;Building+small+things+until+they%27re+big+things" alt="Hi, I'm Cheng — learning in public, one commit at a time" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=2F81F7&center=true&vCenter=true&width=800&lines=Hi%2C+I%27m+Cheng+%F0%9F%91%8B;Learning+in+public%2C+one+commit+at+a+time;Building+small+things+until+they%27re+big+things" alt="Hi, I'm Cheng — learning in public, one commit at a time" />
 </p>
 
 <p align="center">
